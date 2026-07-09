@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Twibbon MPLS SD Islam Plus An-Nur Cikarang Barat TA 2026/2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <audio id="bgMusic" src="assets/sambut-hari-baru.mp3" autoplay loop preload="auto"></audio>
+
+  <div id="welcomePopup" class="popup-overlay">
+    <div class="popup-card">
+      <div class="popup-logo"><img src="assets/logo-mpls.png" alt="Logo MPLS"></div>
+      <p class="popup-badge">MPLS Ramah 2026</p>
+      <h2>Siap MPLS Ramah 2026?</h2>
+      <p class="popup-text">Hari baru, aman dan nyaman di sekolah. Yuk pasang twibbon terbaikmu!</p>
+      <button id="startBtn" class="popup-btn">Saya Siap!</button>
+      <small>Jika audio belum otomatis diputar, klik tombol ini untuk memulai.</small>
+    </div>
+  </div>
+
+  <main class="app">
+    <header class="hero-shell">
+      <nav class="topbar">
+        <div class="brand">
+          <img src="assets/logo-sekolah.png" class="school-logo" alt="Logo Sekolah">
+          <div>
+            <strong>SD Islam Plus An-Nur</strong>
+            <small>Cikarang Barat • TA 2026/2027</small>
+          </div>
+        </div>
+        <button id="musicBtn" class="music-btn" type="button">🔊 Musik</button>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Twibbon MPLS Ramah</p>
+          <h1>Twibbon MPLS SD Islam Plus An-Nur Cikarang Barat TA 2026/2027</h1>
+          <p class="lead">Upload foto, atur posisi dengan mudah, lalu download hasil twibbon PNG siap dibagikan.</p>
+          <div class="hero-actions">
+            <label for="photoInputTop" class="upload-cta">Upload Foto Sekarang</label>
+            <a href="#editor" class="secondary-link">Buka Editor</a>
+          </div>
+          <input id="photoInputTop" type="file" accept="image/*" class="hidden-file" />
+        </div>
+
+        <div class="hero-side-card">
+          <span>✨</span>
+          <strong>Siswa/i Hebat</strong>
+          <p>Belajar bersama, meraih cita, dan menyambut MPLS dengan penuh semangat.</p>
+        </div>
+      </section>
+    </header>
+
+    <section id="editor" class="editor-section">
+      <div class="section-title">
+        <p>Editor Twibbon</p>
+        <h2>Pasang Foto Otomatis</h2>
+      </div>
+
+      <div class="layout">
+        <div class="preview-card">
+          <div class="canvas-area">
+            <canvas id="twibbonCanvas" width="1254" height="1254"></canvas>
+          </div>
+          <div class="preview-note">
+            <span>💡</span>
+            <p>Geser foto langsung di area twibbon. Gunakan zoom dan rotasi agar wajah terlihat pas.</p>
+          </div>
+        </div>
+
+        <aside class="control-card">
+          <div class="control-header">
+            <span>📸</span>
+            <div>
+              <h3>Upload & Atur Foto</h3>
+              <p>Frame twibbon sudah otomatis terpasang.</p>
+            </div>
+          </div>
+
+          <div class="upload-box">
+            <label for="photoInput">Pilih Foto</label>
+            <input id="photoInput" type="file" accept="image/*" />
+          </div>
+
+          <div class="field">
+            <div class="field-label">
+              <label for="zoomRange">Zoom Foto</label>
+              <span id="zoomValue">100%</span>
+            </div>
+            <input id="zoomRange" type="range" min="0.30" max="4" value="1" step="0.01" />
+          </div>
+
+          <div class="field">
+            <div class="field-label">
+              <label for="rotateRange">Rotasi Foto</label>
+              <span id="rotateValue">0°</span>
+            </div>
+            <input id="rotateRange" type="range" min="-30" max="30" value="0" step="1" />
+          </div>
+
+          <div class="button-grid">
+            <button id="centerBtn" class="btn ghost">Tengahkan</button>
+            <button id="resetBtn" class="btn ghost">Reset</button>
+          </div>
+
+          <button id="downloadBtn" class="btn primary">Download Twibbon</button>
+
+          <div class="info-box">
+            <strong>Judul Twibbon</strong>
+            <p>Twibbon MPLS SD Islam Plus An-Nur Cikarang Barat TA 2026/2027</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
